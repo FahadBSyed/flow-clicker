@@ -1,0 +1,1273 @@
+{
+  "version": 2,
+  "activeLevelId": "lvl-mirror-garden",
+  "levels": [
+    {
+      "id": "lvl-mirror-garden",
+      "title": "Mirror Garden",
+      "savedAt": "2026-03-31T18:00:00.000Z",
+      "timeline": {
+        "id": "timeline-mirror-garden",
+        "name": "Mirror Garden",
+        "durationMs": 56200,
+        "defaults": {
+          "orb": {
+            "radius": 20,
+            "color": "#34d399",
+            "fadeInMs": 230,
+            "durationMs": 1820,
+            "fadeOutMs": 260,
+            "pulseScale": 1.12,
+            "pulseDurationMs": 540,
+            "fragmentCount": 10,
+            "warningFlashMs": 118
+          }
+        },
+        "keyframes": [
+          {
+            "id": "kf-garden-0001",
+            "timeMs": 1300,
+            "events": [
+              {
+                "id": "ev-garden-0001",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-001",
+                "values": {
+                  "x": 260,
+                  "y": 260,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 21,
+                  "color": "#34d399",
+                  "durationMs": 1900,
+                  "fadeInMs": 240,
+                  "fadeOutMs": 270,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 126
+                }
+              },
+              {
+                "id": "ev-garden-0002",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-002",
+                "values": {
+                  "x": 540,
+                  "y": 260,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 21,
+                  "color": "#34d399",
+                  "durationMs": 1900,
+                  "fadeInMs": 240,
+                  "fadeOutMs": 270,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 126
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0002",
+            "timeMs": 3800,
+            "events": [
+              {
+                "id": "ev-garden-0003",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-003",
+                "values": {
+                  "x": 320,
+                  "y": 360,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "color": "#34d399",
+                  "durationMs": 1820,
+                  "fadeInMs": 230,
+                  "fadeOutMs": 260,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 540,
+                  "fragmentCount": 11,
+                  "warningFlashMs": 122
+                }
+              },
+              {
+                "id": "ev-garden-0004",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-004",
+                "values": {
+                  "x": 480,
+                  "y": 360,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "color": "#34d399",
+                  "durationMs": 1820,
+                  "fadeInMs": 230,
+                  "fadeOutMs": 260,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 540,
+                  "fragmentCount": 11,
+                  "warningFlashMs": 122
+                }
+              },
+              {
+                "id": "ev-garden-0005",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-005",
+                "values": {
+                  "x": 400,
+                  "y": 220,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 20,
+                  "color": "#34d399",
+                  "durationMs": 1900,
+                  "fadeInMs": 230,
+                  "fadeOutMs": 260,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 540,
+                  "fragmentCount": 11,
+                  "warningFlashMs": 122
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0003",
+            "timeMs": 6900,
+            "events": [
+              {
+                "id": "ev-garden-0006",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-006",
+                "values": {
+                  "x": 230,
+                  "y": 230,
+                  "orbType": "drifting",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "color": "#34d399",
+                  "durationMs": 1980,
+                  "fadeInMs": 230,
+                  "fadeOutMs": 260,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 540,
+                  "fragmentCount": 11,
+                  "warningFlashMs": 122
+                }
+              },
+              {
+                "id": "ev-garden-0007",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-007",
+                "values": {
+                  "x": 400,
+                  "y": 180,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 19,
+                  "color": "#34d399",
+                  "durationMs": 1760,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.1,
+                  "pulseDurationMs": 520,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-garden-0008",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-008",
+                "values": {
+                  "x": 570,
+                  "y": 230,
+                  "orbType": "drifting",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "color": "#34d399",
+                  "durationMs": 1980,
+                  "fadeInMs": 230,
+                  "fadeOutMs": 260,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 540,
+                  "fragmentCount": 11,
+                  "warningFlashMs": 122
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0004",
+            "timeMs": 9800,
+            "events": [
+              {
+                "id": "ev-garden-0009",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-009",
+                "values": {
+                  "x": 260,
+                  "y": 400,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 20,
+                  "color": "#34d399",
+                  "durationMs": 1840,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 520,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-garden-0010",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-010",
+                "values": {
+                  "x": 540,
+                  "y": 400,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 20,
+                  "color": "#34d399",
+                  "durationMs": 1840,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 520,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0005",
+            "timeMs": 12400,
+            "events": [
+              {
+                "id": "ev-garden-0011",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-011",
+                "values": {
+                  "x": 250,
+                  "y": 230,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 19,
+                  "color": "#34d399",
+                  "durationMs": 1720,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.11,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 114
+                }
+              },
+              {
+                "id": "ev-garden-0012",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-012",
+                "values": {
+                  "x": 400,
+                  "y": 300,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 19,
+                  "color": "#34d399",
+                  "durationMs": 1800,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.11,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 114
+                }
+              },
+              {
+                "id": "ev-garden-0013",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-013",
+                "values": {
+                  "x": 550,
+                  "y": 230,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 19,
+                  "color": "#34d399",
+                  "durationMs": 1720,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.11,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 114
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0006",
+            "timeMs": 15300,
+            "events": [
+              {
+                "id": "ev-garden-0014",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-014",
+                "values": {
+                  "x": 280,
+                  "y": 220,
+                  "orbType": "falling",
+                  "interactionType": "click",
+                  "radius": 19,
+                  "color": "#34d399",
+                  "durationMs": 1940,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.13,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 112,
+                  "fallGravityPxPerSec2": 560,
+                  "fallInitialSpeedPxPerSec": 76,
+                  "travelStartX": 280,
+                  "travelStartY": -64,
+                  "travelEndX": 280,
+                  "travelEndY": 664
+                }
+              },
+              {
+                "id": "ev-garden-0015",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-015",
+                "values": {
+                  "x": 400,
+                  "y": 220,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1700,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 240,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 110
+                }
+              },
+              {
+                "id": "ev-garden-0016",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-016",
+                "values": {
+                  "x": 520,
+                  "y": 220,
+                  "orbType": "falling",
+                  "interactionType": "click",
+                  "radius": 19,
+                  "color": "#34d399",
+                  "durationMs": 1940,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.13,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 112,
+                  "fallGravityPxPerSec2": 560,
+                  "fallInitialSpeedPxPerSec": 76,
+                  "travelStartX": 520,
+                  "travelStartY": -64,
+                  "travelEndX": 520,
+                  "travelEndY": 664
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0007",
+            "timeMs": 18500,
+            "events": [
+              {
+                "id": "ev-garden-0017",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-017",
+                "values": {
+                  "x": 240,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1600,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 230,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 490,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 106
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0008",
+            "timeMs": 18920,
+            "events": [
+              {
+                "id": "ev-garden-0018",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-018",
+                "values": {
+                  "x": 360,
+                  "y": 340,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1640,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 230,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 490,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 106
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0009",
+            "timeMs": 19340,
+            "events": [
+              {
+                "id": "ev-garden-0019",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-019",
+                "values": {
+                  "x": 560,
+                  "y": 250,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1600,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 230,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 490,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 106
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0010",
+            "timeMs": 19760,
+            "events": [
+              {
+                "id": "ev-garden-0020",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-020",
+                "values": {
+                  "x": 440,
+                  "y": 200,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1640,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 230,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 490,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 106
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0011",
+            "timeMs": 20180,
+            "events": [
+              {
+                "id": "ev-garden-0021",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-021",
+                "values": {
+                  "x": 280,
+                  "y": 150,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1600,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 230,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 490,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 106
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0012",
+            "timeMs": 20600,
+            "events": [
+              {
+                "id": "ev-garden-0022",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-022",
+                "values": {
+                  "x": 400,
+                  "y": 120,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1660,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 230,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 490,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 106
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0013",
+            "timeMs": 23600,
+            "events": [
+              {
+                "id": "ev-garden-0023",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-023",
+                "values": {
+                  "x": 260,
+                  "y": 240,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "color": "#34d399",
+                  "durationMs": 1760,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 520,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-garden-0024",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-024",
+                "values": {
+                  "x": 540,
+                  "y": 240,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "color": "#34d399",
+                  "durationMs": 1760,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 520,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-garden-0025",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-025",
+                "values": {
+                  "x": 400,
+                  "y": 380,
+                  "orbType": "static",
+                  "interactionType": "no-click",
+                  "radius": 20,
+                  "color": "#34d399",
+                  "durationMs": 1720,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 520,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0014",
+            "timeMs": 26900,
+            "events": [
+              {
+                "id": "ev-garden-0026",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-026",
+                "values": {
+                  "x": 220,
+                  "y": 210,
+                  "orbType": "drifting",
+                  "interactionType": "click",
+                  "radius": 19,
+                  "color": "#34d399",
+                  "durationMs": 1880,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 520,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 114
+                }
+              },
+              {
+                "id": "ev-garden-0027",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-027",
+                "values": {
+                  "x": 320,
+                  "y": 330,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 19,
+                  "color": "#34d399",
+                  "durationMs": 1760,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 520,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 114
+                }
+              },
+              {
+                "id": "ev-garden-0028",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-028",
+                "values": {
+                  "x": 480,
+                  "y": 330,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 19,
+                  "color": "#34d399",
+                  "durationMs": 1820,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 520,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 114
+                }
+              },
+              {
+                "id": "ev-garden-0029",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-029",
+                "values": {
+                  "x": 580,
+                  "y": 210,
+                  "orbType": "drifting",
+                  "interactionType": "click",
+                  "radius": 19,
+                  "color": "#34d399",
+                  "durationMs": 1880,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 520,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 114
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0015",
+            "timeMs": 30400,
+            "events": [
+              {
+                "id": "ev-garden-0030",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-030",
+                "values": {
+                  "x": 300,
+                  "y": 220,
+                  "orbType": "falling",
+                  "interactionType": "swipe",
+                  "radius": 19,
+                  "color": "#34d399",
+                  "durationMs": 2040,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.13,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 112,
+                  "fallGravityPxPerSec2": 560,
+                  "fallInitialSpeedPxPerSec": 76,
+                  "travelStartX": 300,
+                  "travelStartY": -64,
+                  "travelEndX": 300,
+                  "travelEndY": 664
+                }
+              },
+              {
+                "id": "ev-garden-0031",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-031",
+                "values": {
+                  "x": 400,
+                  "y": 180,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1720,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 240,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 108
+                }
+              },
+              {
+                "id": "ev-garden-0032",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-032",
+                "values": {
+                  "x": 500,
+                  "y": 220,
+                  "orbType": "falling",
+                  "interactionType": "swipe",
+                  "radius": 19,
+                  "color": "#34d399",
+                  "durationMs": 2040,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.13,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 112,
+                  "fallGravityPxPerSec2": 560,
+                  "fallInitialSpeedPxPerSec": 76,
+                  "travelStartX": 500,
+                  "travelStartY": -64,
+                  "travelEndX": 500,
+                  "travelEndY": 664
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0016",
+            "timeMs": 33900,
+            "events": [
+              {
+                "id": "ev-garden-0033",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-033",
+                "values": {
+                  "x": 260,
+                  "y": 420,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1560,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 230,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 480,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 104
+                }
+              },
+              {
+                "id": "ev-garden-0034",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-034",
+                "values": {
+                  "x": 400,
+                  "y": 330,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1620,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 230,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 480,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 104
+                }
+              },
+              {
+                "id": "ev-garden-0035",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-035",
+                "values": {
+                  "x": 540,
+                  "y": 420,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1560,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 230,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 480,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 104
+                }
+              },
+              {
+                "id": "ev-garden-0036",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-036",
+                "values": {
+                  "x": 400,
+                  "y": 180,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1560,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 230,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 480,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 104
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0017",
+            "timeMs": 37300,
+            "events": [
+              {
+                "id": "ev-garden-0037",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-037",
+                "values": {
+                  "x": 270,
+                  "y": 220,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1540,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 230,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 480,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 102
+                }
+              },
+              {
+                "id": "ev-garden-0038",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-038",
+                "values": {
+                  "x": 530,
+                  "y": 220,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1540,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 230,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 480,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 102
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0018",
+            "timeMs": 37720,
+            "events": [
+              {
+                "id": "ev-garden-0039",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-039",
+                "values": {
+                  "x": 320,
+                  "y": 320,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1560,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 230,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 480,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 102
+                }
+              },
+              {
+                "id": "ev-garden-0040",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-040",
+                "values": {
+                  "x": 480,
+                  "y": 320,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1560,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 230,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 480,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 102
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0019",
+            "timeMs": 38140,
+            "events": [
+              {
+                "id": "ev-garden-0041",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-041",
+                "values": {
+                  "x": 400,
+                  "y": 170,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1600,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 230,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 480,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 102
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0020",
+            "timeMs": 41500,
+            "events": [
+              {
+                "id": "ev-garden-0042",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-042",
+                "values": {
+                  "x": 240,
+                  "y": 250,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1500,
+                  "fadeInMs": 200,
+                  "fadeOutMs": 220,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 470,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 100
+                }
+              },
+              {
+                "id": "ev-garden-0043",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-043",
+                "values": {
+                  "x": 560,
+                  "y": 250,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1500,
+                  "fadeInMs": 200,
+                  "fadeOutMs": 220,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 470,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 100
+                }
+              },
+              {
+                "id": "ev-garden-0044",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-044",
+                "values": {
+                  "x": 400,
+                  "y": 360,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1560,
+                  "fadeInMs": 200,
+                  "fadeOutMs": 220,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 470,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 100
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0021",
+            "timeMs": 44900,
+            "events": [
+              {
+                "id": "ev-garden-0045",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-045",
+                "values": {
+                  "x": 220,
+                  "y": 420,
+                  "orbType": "drifting",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1700,
+                  "fadeInMs": 200,
+                  "fadeOutMs": 220,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 470,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 100
+                }
+              },
+              {
+                "id": "ev-garden-0046",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-046",
+                "values": {
+                  "x": 320,
+                  "y": 320,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1620,
+                  "fadeInMs": 200,
+                  "fadeOutMs": 220,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 470,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 100
+                }
+              },
+              {
+                "id": "ev-garden-0047",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-047",
+                "values": {
+                  "x": 480,
+                  "y": 320,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1680,
+                  "fadeInMs": 200,
+                  "fadeOutMs": 220,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 470,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 100
+                }
+              },
+              {
+                "id": "ev-garden-0048",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-048",
+                "values": {
+                  "x": 580,
+                  "y": 420,
+                  "orbType": "drifting",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1700,
+                  "fadeInMs": 200,
+                  "fadeOutMs": 220,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 470,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 100
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0022",
+            "timeMs": 48600,
+            "events": [
+              {
+                "id": "ev-garden-0049",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-049",
+                "values": {
+                  "x": 260,
+                  "y": 210,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 17,
+                  "color": "#34d399",
+                  "durationMs": 1460,
+                  "fadeInMs": 190,
+                  "fadeOutMs": 210,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 450,
+                  "fragmentCount": 8,
+                  "warningFlashMs": 96
+                }
+              },
+              {
+                "id": "ev-garden-0050",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-050",
+                "values": {
+                  "x": 540,
+                  "y": 210,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 17,
+                  "color": "#34d399",
+                  "durationMs": 1460,
+                  "fadeInMs": 190,
+                  "fadeOutMs": 210,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 450,
+                  "fragmentCount": 8,
+                  "warningFlashMs": 96
+                }
+              },
+              {
+                "id": "ev-garden-0051",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-051",
+                "values": {
+                  "x": 320,
+                  "y": 360,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 17,
+                  "color": "#34d399",
+                  "durationMs": 1500,
+                  "fadeInMs": 190,
+                  "fadeOutMs": 210,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 450,
+                  "fragmentCount": 8,
+                  "warningFlashMs": 96
+                }
+              },
+              {
+                "id": "ev-garden-0052",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-052",
+                "values": {
+                  "x": 480,
+                  "y": 360,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 17,
+                  "color": "#34d399",
+                  "durationMs": 1500,
+                  "fadeInMs": 190,
+                  "fadeOutMs": 210,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 450,
+                  "fragmentCount": 8,
+                  "warningFlashMs": 96
+                }
+              },
+              {
+                "id": "ev-garden-0053",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-053",
+                "values": {
+                  "x": 400,
+                  "y": 130,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 17,
+                  "color": "#34d399",
+                  "durationMs": 1540,
+                  "fadeInMs": 190,
+                  "fadeOutMs": 210,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 450,
+                  "fragmentCount": 8,
+                  "warningFlashMs": 96
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-garden-0023",
+            "timeMs": 52500,
+            "events": [
+              {
+                "id": "ev-garden-0054",
+                "type": "orb.spawn",
+                "targetId": "orb-garden-054",
+                "values": {
+                  "x": 400,
+                  "y": 300,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "color": "#34d399",
+                  "durationMs": 1560,
+                  "fadeInMs": 200,
+                  "fadeOutMs": 220,
+                  "pulseScale": 1.12,
+                  "pulseDurationMs": 460,
+                  "fragmentCount": 9,
+                  "warningFlashMs": 100
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

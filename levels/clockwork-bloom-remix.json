@@ -1,0 +1,2283 @@
+{
+  "version": 2,
+  "activeLevelId": "lvl-clockwork-bloom-remix",
+  "levels": [
+    {
+      "id": "lvl-clockwork-bloom-remix",
+      "title": "Clockwork Bloom Remix",
+      "savedAt": "2026-03-31T12:00:00.000Z",
+      "timeline": {
+        "id": "timeline-clockwork-bloom-remix",
+        "name": "Clockwork Bloom Remix",
+        "durationMs": 62470,
+        "defaults": {
+          "orb": {
+            "radius": 20,
+            "color": "#34d399",
+            "fadeInMs": 220,
+            "durationMs": 1460,
+            "fadeOutMs": 250,
+            "pulseScale": 1.16,
+            "pulseDurationMs": 520,
+            "fragmentCount": 10,
+            "warningFlashMs": 118
+          }
+        },
+        "keyframes": [
+          {
+            "id": "kf-rmx-0001",
+            "timeMs": 1490,
+            "events": [
+              {
+                "id": "ev-rmx-0001",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-001",
+                "values": {
+                  "x": 400,
+                  "y": 300,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1780,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0002",
+            "timeMs": 3410,
+            "events": [
+              {
+                "id": "ev-rmx-0002",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-002",
+                "values": {
+                  "x": 233,
+                  "y": 239,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1780,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0003",
+            "timeMs": 5330,
+            "events": [
+              {
+                "id": "ev-rmx-0003",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-003",
+                "values": {
+                  "x": 567,
+                  "y": 239,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1780,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0004",
+            "timeMs": 7170,
+            "events": [
+              {
+                "id": "ev-rmx-0004",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-004",
+                "values": {
+                  "x": 408,
+                  "y": 178,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1780,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0005",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-005",
+                "values": {
+                  "x": 292,
+                  "y": 321,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1780,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0006",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-006",
+                "values": {
+                  "x": 485,
+                  "y": 370,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1780,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0005",
+            "timeMs": 9710,
+            "events": [
+              {
+                "id": "ev-rmx-0007",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-007",
+                "values": {
+                  "x": 263,
+                  "y": 221,
+                  "orbType": "drifting",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1780,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0008",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-008",
+                "values": {
+                  "x": 557,
+                  "y": 319,
+                  "orbType": "drifting",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1780,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0006",
+            "timeMs": 12490,
+            "events": [
+              {
+                "id": "ev-rmx-0009",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-009",
+                "values": {
+                  "x": 260,
+                  "y": 420,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 20,
+                  "durationMs": 1760,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0010",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-010",
+                "values": {
+                  "x": 400,
+                  "y": 420,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 20,
+                  "durationMs": 1760,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0011",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-011",
+                "values": {
+                  "x": 540,
+                  "y": 420,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 20,
+                  "durationMs": 1760,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0007",
+            "timeMs": 13720,
+            "events": [
+              {
+                "id": "ev-rmx-0013",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-013",
+                "values": {
+                  "x": 280,
+                  "y": 250,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1760,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0014",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-014",
+                "values": {
+                  "x": 400,
+                  "y": 170,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1760,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0015",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-015",
+                "values": {
+                  "x": 520,
+                  "y": 250,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1760,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0016",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-016",
+                "values": {
+                  "x": 400,
+                  "y": 360,
+                  "orbType": "drifting",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1840,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0008",
+            "timeMs": 15880,
+            "events": [
+              {
+                "id": "ev-rmx-0017",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-017",
+                "values": {
+                  "x": 296,
+                  "y": 208,
+                  "orbType": "drifting",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1520,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0018",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-018",
+                "values": {
+                  "x": 393,
+                  "y": 330,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 20,
+                  "durationMs": 1640,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0019",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-019",
+                "values": {
+                  "x": 533,
+                  "y": 260,
+                  "orbType": "drifting",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1520,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0009",
+            "timeMs": 18490,
+            "events": [
+              {
+                "id": "ev-rmx-0021",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-021",
+                "values": {
+                  "x": 449,
+                  "y": 166,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 20,
+                  "durationMs": 1640,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0010",
+            "timeMs": 19030,
+            "events": [
+              {
+                "id": "ev-rmx-0022",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-022",
+                "values": {
+                  "x": 400,
+                  "y": 230,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1700,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0011",
+            "timeMs": 19570,
+            "events": [
+              {
+                "id": "ev-rmx-0024",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-024",
+                "values": {
+                  "x": 526,
+                  "y": 396,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 20,
+                  "durationMs": 1640,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0012",
+            "timeMs": 20110,
+            "events": [
+              {
+                "id": "ev-rmx-0025",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-025",
+                "values": {
+                  "x": 373,
+                  "y": 463,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1520,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0013",
+            "timeMs": 20650,
+            "events": [
+              {
+                "id": "ev-rmx-0026",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-026",
+                "values": {
+                  "x": 400,
+                  "y": 340,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 20,
+                  "durationMs": 1760,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0014",
+            "timeMs": 21190,
+            "events": [
+              {
+                "id": "ev-rmx-0028",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-028",
+                "values": {
+                  "x": 301,
+                  "y": 191,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1520,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0029",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-029",
+                "values": {
+                  "x": 527,
+                  "y": 233,
+                  "orbType": "sine-falling",
+                  "interactionType": "no-click",
+                  "radius": 18,
+                  "durationMs": 1640,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 240,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 480,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 108,
+                  "travelStartX": 527,
+                  "travelStartY": -64,
+                  "travelEndX": 527,
+                  "travelEndY": 664,
+                  "fallInitialSpeedPxPerSec": 84,
+                  "fallGravityPxPerSec2": 600,
+                  "fallSineAmplitudePx": 50,
+                  "fallSineFrequencyHz": 0.88
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0015",
+            "timeMs": 21730,
+            "events": [
+              {
+                "id": "ev-rmx-0030",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-030",
+                "values": {
+                  "x": 329,
+                  "y": 161,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1520,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0031",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-031",
+                "values": {
+                  "x": 546,
+                  "y": 247,
+                  "orbType": "drifting",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1520,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0032",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-032",
+                "values": {
+                  "x": 249,
+                  "y": 336,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 20,
+                  "durationMs": 1640,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0033",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-033",
+                "values": {
+                  "x": 417,
+                  "y": 455,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1520,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0016",
+            "timeMs": 23210,
+            "events": [
+              {
+                "id": "ev-rmx-0034",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-034",
+                "values": {
+                  "x": 400,
+                  "y": 212,
+                  "orbType": "drifting",
+                  "interactionType": "no-click",
+                  "radius": 20,
+                  "durationMs": 1590,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0035",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-035",
+                "values": {
+                  "x": 253,
+                  "y": 327,
+                  "orbType": "drifting",
+                  "interactionType": "swipe",
+                  "radius": 20,
+                  "durationMs": 1640,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0036",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-036",
+                "values": {
+                  "x": 528,
+                  "y": 377,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 20,
+                  "durationMs": 1640,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0017",
+            "timeMs": 26520,
+            "events": [
+              {
+                "id": "ev-rmx-0037",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-037",
+                "values": {
+                  "x": 263,
+                  "y": 92,
+                  "orbType": "falling",
+                  "interactionType": "swipe",
+                  "travelStartX": 263,
+                  "travelStartY": -64,
+                  "travelEndX": 263,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 560,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "radius": 20,
+                  "durationMs": 1780,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0038",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-038",
+                "values": {
+                  "x": 507,
+                  "y": 92,
+                  "orbType": "falling",
+                  "interactionType": "swipe",
+                  "travelStartX": 507,
+                  "travelStartY": -64,
+                  "travelEndX": 507,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 560,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "radius": 20,
+                  "durationMs": 1780,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0039",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-039",
+                "values": {
+                  "x": 730,
+                  "y": 92,
+                  "orbType": "falling",
+                  "interactionType": "click",
+                  "travelStartX": 730,
+                  "travelStartY": -64,
+                  "travelEndX": 730,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 560,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "radius": 20,
+                  "durationMs": 1660,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0018",
+            "timeMs": 29600,
+            "events": [
+              {
+                "id": "ev-rmx-0040",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-040",
+                "values": {
+                  "x": 290,
+                  "y": 220,
+                  "orbType": "falling",
+                  "interactionType": "swipe",
+                  "travelStartX": 290,
+                  "travelStartY": -64,
+                  "travelEndX": 290,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 560,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "radius": 20,
+                  "durationMs": 1840,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0041",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-041",
+                "values": {
+                  "x": 400,
+                  "y": 220,
+                  "orbType": "sine-falling",
+                  "interactionType": "click",
+                  "travelStartX": 400,
+                  "travelStartY": -64,
+                  "travelEndX": 400,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 560,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "fallSineAmplitudePx": 54,
+                  "fallSineFrequencyHz": 0.72,
+                  "radius": 20,
+                  "durationMs": 1720,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0042",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-042",
+                "values": {
+                  "x": 510,
+                  "y": 220,
+                  "orbType": "falling",
+                  "interactionType": "swipe",
+                  "travelStartX": 510,
+                  "travelStartY": -64,
+                  "travelEndX": 510,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 600,
+                  "fallInitialSpeedPxPerSec": 84,
+                  "radius": 18,
+                  "durationMs": 1840,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 240,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 480,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 108
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0019",
+            "timeMs": 32470,
+            "events": [
+              {
+                "id": "ev-rmx-0043",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-043",
+                "values": {
+                  "x": 613,
+                  "y": 92,
+                  "orbType": "falling",
+                  "interactionType": "click",
+                  "travelStartX": 613,
+                  "travelStartY": -64,
+                  "travelEndX": 613,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 560,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "radius": 20,
+                  "durationMs": 1660,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0020",
+            "timeMs": 33410,
+            "events": [
+              {
+                "id": "ev-rmx-0044",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-044",
+                "values": {
+                  "x": 546,
+                  "y": 92,
+                  "orbType": "falling",
+                  "interactionType": "click",
+                  "travelStartX": 546,
+                  "travelStartY": -64,
+                  "travelEndX": 546,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 560,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "radius": 20,
+                  "durationMs": 1660,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0021",
+            "timeMs": 34340,
+            "events": [
+              {
+                "id": "ev-rmx-0045",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-045",
+                "values": {
+                  "x": 636,
+                  "y": 92,
+                  "orbType": "sine-falling",
+                  "interactionType": "swipe",
+                  "travelStartX": 636,
+                  "travelStartY": -64,
+                  "travelEndX": 636,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 560,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "radius": 20,
+                  "durationMs": 1840,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118,
+                  "fallSineAmplitudePx": 36,
+                  "fallSineFrequencyHz": 0.88
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0022",
+            "timeMs": 34760,
+            "events": [
+              {
+                "id": "ev-rmx-0046",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-046",
+                "values": {
+                  "x": 260,
+                  "y": 300,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 20,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0047",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-047",
+                "values": {
+                  "x": 400,
+                  "y": 220,
+                  "orbType": "falling",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1560,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118,
+                  "travelStartX": 400,
+                  "travelStartY": -64,
+                  "travelEndX": 400,
+                  "travelEndY": 664,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "fallGravityPxPerSec2": 560
+                }
+              },
+              {
+                "id": "ev-rmx-0048",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-048",
+                "values": {
+                  "x": 540,
+                  "y": 300,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 20,
+                  "durationMs": 1360,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.14,
+                  "pulseDurationMs": 560,
+                  "fragmentCount": 12,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0023",
+            "timeMs": 36340,
+            "events": [
+              {
+                "id": "ev-rmx-0050",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-050",
+                "values": {
+                  "x": 250,
+                  "y": 240,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "durationMs": 1640,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0051",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-051",
+                "values": {
+                  "x": 400,
+                  "y": 180,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1640,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0052",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-052",
+                "values": {
+                  "x": 550,
+                  "y": 240,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "durationMs": 1640,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0024",
+            "timeMs": 37470,
+            "events": [
+              {
+                "id": "ev-rmx-0054",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-054",
+                "values": {
+                  "x": 470,
+                  "y": 170,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0025",
+            "timeMs": 37890,
+            "events": [
+              {
+                "id": "ev-rmx-0055",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-055",
+                "values": {
+                  "x": 612,
+                  "y": 359,
+                  "orbType": "sine-falling",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1680,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118,
+                  "travelStartX": 612,
+                  "travelStartY": -64,
+                  "travelEndX": 612,
+                  "travelEndY": 664,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "fallGravityPxPerSec2": 640,
+                  "fallSineAmplitudePx": 36,
+                  "fallSineFrequencyHz": 0.72
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0026",
+            "timeMs": 38310,
+            "events": [
+              {
+                "id": "ev-rmx-0056",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-056",
+                "values": {
+                  "x": 504,
+                  "y": 446,
+                  "orbType": "falling",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1620,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118,
+                  "travelStartX": 504,
+                  "travelStartY": -64,
+                  "travelEndX": 504,
+                  "travelEndY": 664,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "fallGravityPxPerSec2": 640
+                }
+              },
+              {
+                "id": "ev-rmx-0057",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-057",
+                "values": {
+                  "x": 324,
+                  "y": 488,
+                  "orbType": "sine-falling",
+                  "interactionType": "no-click",
+                  "radius": 18,
+                  "durationMs": 1740,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 240,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 480,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 108,
+                  "travelStartX": 324,
+                  "travelStartY": -64,
+                  "travelEndX": 324,
+                  "travelEndY": 664,
+                  "fallInitialSpeedPxPerSec": 84,
+                  "fallGravityPxPerSec2": 680,
+                  "fallSineAmplitudePx": 50,
+                  "fallSineFrequencyHz": 0.88
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0027",
+            "timeMs": 38730,
+            "events": [
+              {
+                "id": "ev-rmx-0058",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-058",
+                "values": {
+                  "x": 353,
+                  "y": 455,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "durationMs": 1360,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0028",
+            "timeMs": 39150,
+            "events": [
+              {
+                "id": "ev-rmx-0059",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-059",
+                "values": {
+                  "x": 170,
+                  "y": 275,
+                  "orbType": "drifting",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0060",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-060",
+                "values": {
+                  "x": 658,
+                  "y": 317,
+                  "orbType": "sine-falling",
+                  "interactionType": "no-click",
+                  "radius": 18,
+                  "durationMs": 1600,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 240,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 480,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 108,
+                  "travelStartX": 658,
+                  "travelStartY": -64,
+                  "travelEndX": 658,
+                  "travelEndY": 664,
+                  "fallInitialSpeedPxPerSec": 84,
+                  "fallGravityPxPerSec2": 680,
+                  "fallSineAmplitudePx": 40,
+                  "fallSineFrequencyHz": 0.88
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0029",
+            "timeMs": 39570,
+            "events": [
+              {
+                "id": "ev-rmx-0061",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-061",
+                "values": {
+                  "x": 347,
+                  "y": 119,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0030",
+            "timeMs": 39990,
+            "events": [
+              {
+                "id": "ev-rmx-0062",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-062",
+                "values": {
+                  "x": 260,
+                  "y": 400,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "durationMs": 1560,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0063",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-063",
+                "values": {
+                  "x": 400,
+                  "y": 300,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1560,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0064",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-064",
+                "values": {
+                  "x": 540,
+                  "y": 400,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "durationMs": 1560,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0031",
+            "timeMs": 41500,
+            "events": [
+              {
+                "id": "ev-rmx-0068",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-068",
+                "values": {
+                  "x": 271,
+                  "y": 345,
+                  "orbType": "sine-falling",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1680,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118,
+                  "travelStartX": 271,
+                  "travelStartY": -64,
+                  "travelEndX": 271,
+                  "travelEndY": 664,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "fallGravityPxPerSec2": 640,
+                  "fallSineAmplitudePx": 54,
+                  "fallSineFrequencyHz": 0.72
+                }
+              },
+              {
+                "id": "ev-rmx-0069",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-069",
+                "values": {
+                  "x": 285,
+                  "y": 479,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0070",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-070",
+                "values": {
+                  "x": 502,
+                  "y": 452,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0032",
+            "timeMs": 41990,
+            "events": [
+              {
+                "id": "ev-rmx-0071",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-071",
+                "values": {
+                  "x": 279,
+                  "y": 159,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0072",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-072",
+                "values": {
+                  "x": 533,
+                  "y": 131,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0073",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-073",
+                "values": {
+                  "x": 535,
+                  "y": 312,
+                  "orbType": "drifting",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0033",
+            "timeMs": 43540,
+            "events": [
+              {
+                "id": "ev-rmx-0074",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-074",
+                "values": {
+                  "x": 406,
+                  "y": 92,
+                  "orbType": "sine-falling",
+                  "interactionType": "click",
+                  "travelStartX": 406,
+                  "travelStartY": -64,
+                  "travelEndX": 406,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 640,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "radius": 18,
+                  "durationMs": 1560,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118,
+                  "fallSineAmplitudePx": 36,
+                  "fallSineFrequencyHz": 0.88
+                }
+              },
+              {
+                "id": "ev-rmx-0075",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-075",
+                "values": {
+                  "x": 536,
+                  "y": 92,
+                  "orbType": "sine-falling",
+                  "interactionType": "swipe",
+                  "travelStartX": 536,
+                  "travelStartY": -64,
+                  "travelEndX": 536,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 640,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "fallSineAmplitudePx": 45,
+                  "fallSineFrequencyHz": 0.72,
+                  "radius": 18,
+                  "durationMs": 1680,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0076",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-076",
+                "values": {
+                  "x": 730,
+                  "y": 92,
+                  "orbType": "sine-falling",
+                  "interactionType": "click",
+                  "travelStartX": 730,
+                  "travelStartY": -64,
+                  "travelEndX": 730,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 640,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "radius": 18,
+                  "durationMs": 1560,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118,
+                  "fallSineAmplitudePx": 54,
+                  "fallSineFrequencyHz": 0.7999999999999999
+                }
+              },
+              {
+                "id": "ev-rmx-0077",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-077",
+                "values": {
+                  "x": 730,
+                  "y": 203,
+                  "orbType": "sine-falling",
+                  "interactionType": "swipe",
+                  "travelStartX": 730,
+                  "travelStartY": -64,
+                  "travelEndX": 730,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 640,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "fallSineAmplitudePx": 63,
+                  "fallSineFrequencyHz": 0.88,
+                  "radius": 18,
+                  "durationMs": 1680,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0078",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-078",
+                "values": {
+                  "x": 366,
+                  "y": 108,
+                  "orbType": "falling",
+                  "interactionType": "no-click",
+                  "travelStartX": 366,
+                  "travelStartY": -64,
+                  "travelEndX": 366,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 680,
+                  "fallInitialSpeedPxPerSec": 84,
+                  "radius": 18,
+                  "durationMs": 1680,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 240,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 480,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 108
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0034",
+            "timeMs": 46340,
+            "events": [
+              {
+                "id": "ev-rmx-0079",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-079",
+                "values": {
+                  "x": 240,
+                  "y": 240,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1500,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0080",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-080",
+                "values": {
+                  "x": 400,
+                  "y": 150,
+                  "orbType": "falling",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "durationMs": 1500,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118,
+                  "travelStartX": 400,
+                  "travelStartY": -64,
+                  "travelEndX": 400,
+                  "travelEndY": 664,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "fallGravityPxPerSec2": 640
+                }
+              },
+              {
+                "id": "ev-rmx-0081",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-081",
+                "values": {
+                  "x": 560,
+                  "y": 240,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1500,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0035",
+            "timeMs": 48100,
+            "events": [
+              {
+                "id": "ev-rmx-0084",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-084",
+                "values": {
+                  "x": 553,
+                  "y": 210,
+                  "orbType": "falling",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1620,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118,
+                  "travelStartX": 553,
+                  "travelStartY": -64,
+                  "travelEndX": 553,
+                  "travelEndY": 664,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "fallGravityPxPerSec2": 640
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0036",
+            "timeMs": 48520,
+            "events": [
+              {
+                "id": "ev-rmx-0085",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-085",
+                "values": {
+                  "x": 523,
+                  "y": 311,
+                  "orbType": "sine-falling",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1680,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118,
+                  "travelStartX": 523,
+                  "travelStartY": -64,
+                  "travelEndX": 523,
+                  "travelEndY": 664,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "fallGravityPxPerSec2": 640,
+                  "fallSineAmplitudePx": 63,
+                  "fallSineFrequencyHz": 0.88
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0037",
+            "timeMs": 48940,
+            "events": [
+              {
+                "id": "ev-rmx-0086",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-086",
+                "values": {
+                  "x": 489,
+                  "y": 457,
+                  "orbType": "sine-falling",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1680,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118,
+                  "travelStartX": 489,
+                  "travelStartY": -64,
+                  "travelEndX": 489,
+                  "travelEndY": 664,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "fallGravityPxPerSec2": 640,
+                  "fallSineAmplitudePx": 36,
+                  "fallSineFrequencyHz": 0.72
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0038",
+            "timeMs": 49360,
+            "events": [
+              {
+                "id": "ev-rmx-0087",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-087",
+                "values": {
+                  "x": 251,
+                  "y": 428,
+                  "orbType": "falling",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1620,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118,
+                  "travelStartX": 251,
+                  "travelStartY": -64,
+                  "travelEndX": 251,
+                  "travelEndY": 664,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "fallGravityPxPerSec2": 640
+                }
+              },
+              {
+                "id": "ev-rmx-0088",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-088",
+                "values": {
+                  "x": 577,
+                  "y": 470,
+                  "orbType": "sine-falling",
+                  "interactionType": "no-click",
+                  "radius": 18,
+                  "durationMs": 1740,
+                  "fadeInMs": 210,
+                  "fadeOutMs": 240,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 480,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 108,
+                  "travelStartX": 577,
+                  "travelStartY": -64,
+                  "travelEndX": 577,
+                  "travelEndY": 664,
+                  "fallInitialSpeedPxPerSec": 84,
+                  "fallGravityPxPerSec2": 680,
+                  "fallSineAmplitudePx": 50,
+                  "fallSineFrequencyHz": 0.88
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0039",
+            "timeMs": 49780,
+            "events": [
+              {
+                "id": "ev-rmx-0089",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-089",
+                "values": {
+                  "x": 270,
+                  "y": 258,
+                  "orbType": "falling",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118,
+                  "travelStartX": 270,
+                  "travelStartY": -64,
+                  "travelEndX": 270,
+                  "travelEndY": 664,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "fallGravityPxPerSec2": 640
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0040",
+            "timeMs": 50200,
+            "events": [
+              {
+                "id": "ev-rmx-0090",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-090",
+                "values": {
+                  "x": 343,
+                  "y": 146,
+                  "orbType": "drifting",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0041",
+            "timeMs": 50620,
+            "events": [
+              {
+                "id": "ev-rmx-0091",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-091",
+                "values": {
+                  "x": 320,
+                  "y": 360,
+                  "orbType": "falling",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "durationMs": 1700,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118,
+                  "travelStartX": 320,
+                  "travelStartY": -64,
+                  "travelEndX": 320,
+                  "travelEndY": 664,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "fallGravityPxPerSec2": 640
+                }
+              },
+              {
+                "id": "ev-rmx-0092",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-092",
+                "values": {
+                  "x": 480,
+                  "y": 360,
+                  "orbType": "falling",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "durationMs": 1700,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118,
+                  "travelStartX": 480,
+                  "travelStartY": -64,
+                  "travelEndX": 480,
+                  "travelEndY": 664,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "fallGravityPxPerSec2": 640
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0042",
+            "timeMs": 52700,
+            "events": [
+              {
+                "id": "ev-rmx-0096",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-096",
+                "values": {
+                  "x": 280,
+                  "y": 250,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "durationMs": 1540,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0097",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-097",
+                "values": {
+                  "x": 520,
+                  "y": 250,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1540,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0043",
+            "timeMs": 53120,
+            "events": [
+              {
+                "id": "ev-rmx-0099",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-099",
+                "values": {
+                  "x": 280,
+                  "y": 370,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1540,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0100",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-100",
+                "values": {
+                  "x": 520,
+                  "y": 370,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "durationMs": 1540,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0044",
+            "timeMs": 54000,
+            "events": [
+              {
+                "id": "ev-rmx-0102",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-102",
+                "values": {
+                  "x": 516,
+                  "y": 92,
+                  "orbType": "falling",
+                  "interactionType": "click",
+                  "travelStartX": 516,
+                  "travelStartY": -64,
+                  "travelEndX": 516,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 640,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "radius": 18,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0103",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-103",
+                "values": {
+                  "x": 730,
+                  "y": 92,
+                  "orbType": "sine-falling",
+                  "interactionType": "swipe",
+                  "travelStartX": 730,
+                  "travelStartY": -64,
+                  "travelEndX": 730,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 640,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "radius": 18,
+                  "durationMs": 1540,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118,
+                  "fallSineAmplitudePx": 36,
+                  "fallSineFrequencyHz": 0.88
+                }
+              },
+              {
+                "id": "ev-rmx-0104",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-104",
+                "values": {
+                  "x": 730,
+                  "y": 282,
+                  "orbType": "falling",
+                  "interactionType": "swipe",
+                  "travelStartX": 730,
+                  "travelStartY": -64,
+                  "travelEndX": 730,
+                  "travelEndY": 664,
+                  "fallGravityPxPerSec2": 640,
+                  "fallInitialSpeedPxPerSec": 80,
+                  "radius": 18,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0045",
+            "timeMs": 56380,
+            "events": [
+              {
+                "id": "ev-rmx-0105",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-105",
+                "values": {
+                  "x": 220,
+                  "y": 310,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0106",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-106",
+                "values": {
+                  "x": 340,
+                  "y": 220,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 18,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              },
+              {
+                "id": "ev-rmx-0107",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-107",
+                "values": {
+                  "x": 460,
+                  "y": 220,
+                  "orbType": "static",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "fragmentCount": 10,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-rmx-0046",
+            "timeMs": 58870,
+            "events": [
+              {
+                "id": "ev-rmx-0111",
+                "type": "orb.spawn",
+                "targetId": "orb-rmx-111",
+                "values": {
+                  "x": 368,
+                  "y": 300,
+                  "orbType": "drifting",
+                  "interactionType": "swipe",
+                  "radius": 18,
+                  "fragmentCount": 10,
+                  "durationMs": 1480,
+                  "fadeInMs": 220,
+                  "fadeOutMs": 250,
+                  "pulseScale": 1.16,
+                  "pulseDurationMs": 500,
+                  "warningFlashMs": 118
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

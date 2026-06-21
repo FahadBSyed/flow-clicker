@@ -1,0 +1,3887 @@
+{
+  "version": 2,
+  "activeLevelId": "lvl-clockwork-hearts",
+  "levels": [
+    {
+      "id": "lvl-clockwork-hearts",
+      "title": "Clockwork Hearts",
+      "savedAt": "2026-04-05T18:00:00Z",
+      "timeline": {
+        "id": "timeline-clockwork-hearts",
+        "name": "Clockwork Hearts",
+        "durationMs": 390949,
+        "defaults": {
+          "orb": {
+            "radius": 22,
+            "color": "#34d399",
+            "fadeInMs": 180,
+            "durationMs": 1450,
+            "fadeOutMs": 220,
+            "pulseScale": 1.1,
+            "pulseDurationMs": 360,
+            "fragmentCount": 12,
+            "warningFlashMs": 100
+          }
+        },
+        "keyframes": [
+          {
+            "id": "kf-0001",
+            "timeMs": 5179,
+            "events": [
+              {
+                "id": "ev-0001",
+                "type": "orb.spawn",
+                "targetId": "orb-0001",
+                "values": {
+                  "x": 220,
+                  "y": 324,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0002",
+            "timeMs": 5877,
+            "events": [
+              {
+                "id": "ev-0002",
+                "type": "orb.spawn",
+                "targetId": "orb-0002",
+                "values": {
+                  "x": 400,
+                  "y": 315,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0003",
+            "timeMs": 8667,
+            "events": [
+              {
+                "id": "ev-0003",
+                "type": "orb.spawn",
+                "targetId": "orb-0003",
+                "values": {
+                  "x": 580,
+                  "y": 318,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0004",
+            "timeMs": 11458,
+            "events": [
+              {
+                "id": "ev-0004",
+                "type": "orb.spawn",
+                "targetId": "orb-0004",
+                "values": {
+                  "x": 320,
+                  "y": 346,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0005",
+            "timeMs": 14249,
+            "events": [
+              {
+                "id": "ev-0005",
+                "type": "orb.spawn",
+                "targetId": "orb-0005",
+                "values": {
+                  "x": 480,
+                  "y": 294,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0006",
+            "timeMs": 17040,
+            "events": [
+              {
+                "id": "ev-0006",
+                "type": "orb.spawn",
+                "targetId": "orb-0006",
+                "values": {
+                  "x": 260,
+                  "y": 322,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0007",
+            "timeMs": 24714,
+            "events": [
+              {
+                "id": "ev-0007",
+                "type": "orb.spawn",
+                "targetId": "orb-0007",
+                "values": {
+                  "x": 540,
+                  "y": 290,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0008",
+            "timeMs": 25412,
+            "events": [
+              {
+                "id": "ev-0008",
+                "type": "orb.spawn",
+                "targetId": "orb-0008",
+                "values": {
+                  "x": 400,
+                  "y": 305,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0009",
+            "timeMs": 27505,
+            "events": [
+              {
+                "id": "ev-0009",
+                "type": "orb.spawn",
+                "targetId": "orb-0009",
+                "values": {
+                  "x": 220,
+                  "y": 283,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0010",
+            "timeMs": 28202,
+            "events": [
+              {
+                "id": "ev-0010",
+                "type": "orb.spawn",
+                "targetId": "orb-0010",
+                "values": {
+                  "x": 250,
+                  "y": 220,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              },
+              {
+                "id": "ev-0011",
+                "type": "orb.spawn",
+                "targetId": "orb-0011",
+                "values": {
+                  "x": 550,
+                  "y": 220,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0011",
+            "timeMs": 28900,
+            "events": [
+              {
+                "id": "ev-0012",
+                "type": "orb.spawn",
+                "targetId": "orb-0012",
+                "values": {
+                  "x": 580,
+                  "y": 326,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0012",
+            "timeMs": 29598,
+            "events": [
+              {
+                "id": "ev-0013",
+                "type": "orb.spawn",
+                "targetId": "orb-0013",
+                "values": {
+                  "x": 320,
+                  "y": 304,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0013",
+            "timeMs": 32388,
+            "events": [
+              {
+                "id": "ev-0014",
+                "type": "orb.spawn",
+                "targetId": "orb-0014",
+                "values": {
+                  "x": 480,
+                  "y": 298,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0014",
+            "timeMs": 34481,
+            "events": [
+              {
+                "id": "ev-0015",
+                "type": "orb.spawn",
+                "targetId": "orb-0015",
+                "values": {
+                  "x": 260,
+                  "y": 314,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0015",
+            "timeMs": 35877,
+            "events": [
+              {
+                "id": "ev-0016",
+                "type": "orb.spawn",
+                "targetId": "orb-0016",
+                "values": {
+                  "x": 540,
+                  "y": 299,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0016",
+            "timeMs": 39365,
+            "events": [
+              {
+                "id": "ev-0017",
+                "type": "orb.spawn",
+                "targetId": "orb-0017",
+                "values": {
+                  "x": 400,
+                  "y": 297,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0017",
+            "timeMs": 41458,
+            "events": [
+              {
+                "id": "ev-0018",
+                "type": "orb.spawn",
+                "targetId": "orb-0018",
+                "values": {
+                  "x": 220,
+                  "y": 288,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0018",
+            "timeMs": 44946,
+            "events": [
+              {
+                "id": "ev-0019",
+                "type": "orb.spawn",
+                "targetId": "orb-0019",
+                "values": {
+                  "x": 400,
+                  "y": 314,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0019",
+            "timeMs": 47737,
+            "events": [
+              {
+                "id": "ev-0020",
+                "type": "orb.spawn",
+                "targetId": "orb-0020",
+                "values": {
+                  "x": 580,
+                  "y": 287,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0020",
+            "timeMs": 49133,
+            "events": [
+              {
+                "id": "ev-0021",
+                "type": "orb.spawn",
+                "targetId": "orb-0021",
+                "values": {
+                  "x": 320,
+                  "y": 301,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0021",
+            "timeMs": 49830,
+            "events": [
+              {
+                "id": "ev-0022",
+                "type": "orb.spawn",
+                "targetId": "orb-0022",
+                "values": {
+                  "x": 480,
+                  "y": 299,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0022",
+            "timeMs": 51226,
+            "events": [
+              {
+                "id": "ev-0023",
+                "type": "orb.spawn",
+                "targetId": "orb-0023",
+                "values": {
+                  "x": 260,
+                  "y": 297,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0023",
+            "timeMs": 51923,
+            "events": [
+              {
+                "id": "ev-0024",
+                "type": "orb.spawn",
+                "targetId": "orb-0024",
+                "values": {
+                  "x": 520,
+                  "y": 220,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              },
+              {
+                "id": "ev-0025",
+                "type": "orb.spawn",
+                "targetId": "orb-0025",
+                "values": {
+                  "x": 280,
+                  "y": 380,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0024",
+            "timeMs": 55412,
+            "events": [
+              {
+                "id": "ev-0026",
+                "type": "orb.spawn",
+                "targetId": "orb-0026",
+                "values": {
+                  "x": 400,
+                  "y": 306,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0025",
+            "timeMs": 57505,
+            "events": [
+              {
+                "id": "ev-0027",
+                "type": "orb.spawn",
+                "targetId": "orb-0027",
+                "values": {
+                  "x": 220,
+                  "y": 288,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0026",
+            "timeMs": 59598,
+            "events": [
+              {
+                "id": "ev-0028",
+                "type": "orb.spawn",
+                "targetId": "orb-0028",
+                "values": {
+                  "x": 400,
+                  "y": 229,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0027",
+            "timeMs": 60295,
+            "events": [
+              {
+                "id": "ev-0029",
+                "type": "orb.spawn",
+                "targetId": "orb-0029",
+                "values": {
+                  "x": 280,
+                  "y": 220,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              },
+              {
+                "id": "ev-0030",
+                "type": "orb.spawn",
+                "targetId": "orb-0030",
+                "values": {
+                  "x": 520,
+                  "y": 380,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0028",
+            "timeMs": 62388,
+            "events": [
+              {
+                "id": "ev-0031",
+                "type": "orb.spawn",
+                "targetId": "orb-0031",
+                "values": {
+                  "x": 320,
+                  "y": 256,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0029",
+            "timeMs": 65877,
+            "events": [
+              {
+                "id": "ev-0032",
+                "type": "orb.spawn",
+                "targetId": "orb-0032",
+                "values": {
+                  "x": 480,
+                  "y": 289,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0030",
+            "timeMs": 72156,
+            "events": [
+              {
+                "id": "ev-0033",
+                "type": "orb.spawn",
+                "targetId": "orb-0033",
+                "values": {
+                  "x": 260,
+                  "y": 429,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0031",
+            "timeMs": 73551,
+            "events": [
+              {
+                "id": "ev-0034",
+                "type": "orb.spawn",
+                "targetId": "orb-0034",
+                "values": {
+                  "x": 540,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0032",
+            "timeMs": 76342,
+            "events": [
+              {
+                "id": "ev-0035",
+                "type": "orb.spawn",
+                "targetId": "orb-0035",
+                "values": {
+                  "x": 400,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0033",
+            "timeMs": 84714,
+            "events": [
+              {
+                "id": "ev-0036",
+                "type": "orb.spawn",
+                "targetId": "orb-0036",
+                "values": {
+                  "x": 220,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0034",
+            "timeMs": 87505,
+            "events": [
+              {
+                "id": "ev-0037",
+                "type": "orb.spawn",
+                "targetId": "orb-0037",
+                "values": {
+                  "x": 400,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0035",
+            "timeMs": 90295,
+            "events": [
+              {
+                "id": "ev-0038",
+                "type": "orb.spawn",
+                "targetId": "orb-0038",
+                "values": {
+                  "x": 580,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0036",
+            "timeMs": 90993,
+            "events": [
+              {
+                "id": "ev-0039",
+                "type": "orb.spawn",
+                "targetId": "orb-0039",
+                "values": {
+                  "x": 320,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0037",
+            "timeMs": 93086,
+            "events": [
+              {
+                "id": "ev-0040",
+                "type": "orb.spawn",
+                "targetId": "orb-0040",
+                "values": {
+                  "x": 480,
+                  "y": 418,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0038",
+            "timeMs": 95877,
+            "events": [
+              {
+                "id": "ev-0041",
+                "type": "orb.spawn",
+                "targetId": "orb-0041",
+                "values": {
+                  "x": 260,
+                  "y": 407,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0039",
+            "timeMs": 100063,
+            "events": [
+              {
+                "id": "ev-0042",
+                "type": "orb.spawn",
+                "targetId": "orb-0042",
+                "values": {
+                  "x": 540,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0040",
+            "timeMs": 101458,
+            "events": [
+              {
+                "id": "ev-0043",
+                "type": "orb.spawn",
+                "targetId": "orb-0043",
+                "values": {
+                  "x": 400,
+                  "y": 424,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0041",
+            "timeMs": 106342,
+            "events": [
+              {
+                "id": "ev-0044",
+                "type": "orb.spawn",
+                "targetId": "orb-0044",
+                "values": {
+                  "x": 220,
+                  "y": 371,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0042",
+            "timeMs": 107040,
+            "events": [
+              {
+                "id": "ev-0045",
+                "type": "orb.spawn",
+                "targetId": "orb-0045",
+                "values": {
+                  "x": 400,
+                  "y": 397,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0043",
+            "timeMs": 109830,
+            "events": [
+              {
+                "id": "ev-0046",
+                "type": "orb.spawn",
+                "targetId": "orb-0046",
+                "values": {
+                  "x": 580,
+                  "y": 368,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0044",
+            "timeMs": 115412,
+            "events": [
+              {
+                "id": "ev-0047",
+                "type": "orb.spawn",
+                "targetId": "orb-0047",
+                "values": {
+                  "x": 320,
+                  "y": 356,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0045",
+            "timeMs": 118202,
+            "events": [
+              {
+                "id": "ev-0048",
+                "type": "orb.spawn",
+                "targetId": "orb-0048",
+                "values": {
+                  "x": 480,
+                  "y": 412,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0046",
+            "timeMs": 119598,
+            "events": [
+              {
+                "id": "ev-0049",
+                "type": "orb.spawn",
+                "targetId": "orb-0049",
+                "values": {
+                  "x": 260,
+                  "y": 402,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0047",
+            "timeMs": 120993,
+            "events": [
+              {
+                "id": "ev-0050",
+                "type": "orb.spawn",
+                "targetId": "orb-0050",
+                "values": {
+                  "x": 540,
+                  "y": 390,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0048",
+            "timeMs": 127970,
+            "events": [
+              {
+                "id": "ev-0051",
+                "type": "orb.spawn",
+                "targetId": "orb-0051",
+                "values": {
+                  "x": 400,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0049",
+            "timeMs": 128667,
+            "events": [
+              {
+                "id": "ev-0052",
+                "type": "orb.spawn",
+                "targetId": "orb-0052",
+                "values": {
+                  "x": 220,
+                  "y": 361,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0050",
+            "timeMs": 129365,
+            "events": [
+              {
+                "id": "ev-0053",
+                "type": "orb.spawn",
+                "targetId": "orb-0053",
+                "values": {
+                  "x": 400,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0051",
+            "timeMs": 132156,
+            "events": [
+              {
+                "id": "ev-0054",
+                "type": "orb.spawn",
+                "targetId": "orb-0054",
+                "values": {
+                  "x": 580,
+                  "y": 408,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0052",
+            "timeMs": 137737,
+            "events": [
+              {
+                "id": "ev-0055",
+                "type": "orb.spawn",
+                "targetId": "orb-0055",
+                "values": {
+                  "x": 320,
+                  "y": 394,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0053",
+            "timeMs": 140528,
+            "events": [
+              {
+                "id": "ev-0056",
+                "type": "orb.spawn",
+                "targetId": "orb-0056",
+                "values": {
+                  "x": 480,
+                  "y": 303,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0054",
+            "timeMs": 144714,
+            "events": [
+              {
+                "id": "ev-0057",
+                "type": "orb.spawn",
+                "targetId": "orb-0057",
+                "values": {
+                  "x": 260,
+                  "y": 426,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0055",
+            "timeMs": 150993,
+            "events": [
+              {
+                "id": "ev-0058",
+                "type": "orb.spawn",
+                "targetId": "orb-0058",
+                "values": {
+                  "x": 540,
+                  "y": 424,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0056",
+            "timeMs": 151691,
+            "events": [
+              {
+                "id": "ev-0059",
+                "type": "orb.spawn",
+                "targetId": "orb-0059",
+                "values": {
+                  "x": 400,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0057",
+            "timeMs": 154481,
+            "events": [
+              {
+                "id": "ev-0060",
+                "type": "orb.spawn",
+                "targetId": "orb-0060",
+                "values": {
+                  "x": 220,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0058",
+            "timeMs": 160760,
+            "events": [
+              {
+                "id": "ev-0061",
+                "type": "orb.spawn",
+                "targetId": "orb-0061",
+                "values": {
+                  "x": 400,
+                  "y": 297,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0059",
+            "timeMs": 162853,
+            "events": [
+              {
+                "id": "ev-0062",
+                "type": "orb.spawn",
+                "targetId": "orb-0062",
+                "values": {
+                  "x": 580,
+                  "y": 288,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0060",
+            "timeMs": 167737,
+            "events": [
+              {
+                "id": "ev-0063",
+                "type": "orb.spawn",
+                "targetId": "orb-0063",
+                "values": {
+                  "x": 320,
+                  "y": 294,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0061",
+            "timeMs": 169133,
+            "events": [
+              {
+                "id": "ev-0064",
+                "type": "orb.spawn",
+                "targetId": "orb-0064",
+                "values": {
+                  "x": 250,
+                  "y": 380,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              },
+              {
+                "id": "ev-0065",
+                "type": "orb.spawn",
+                "targetId": "orb-0065",
+                "values": {
+                  "x": 550,
+                  "y": 380,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0062",
+            "timeMs": 169830,
+            "events": [
+              {
+                "id": "ev-0066",
+                "type": "orb.spawn",
+                "targetId": "orb-0066",
+                "values": {
+                  "x": 260,
+                  "y": 287,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0063",
+            "timeMs": 171226,
+            "events": [
+              {
+                "id": "ev-0067",
+                "type": "orb.spawn",
+                "targetId": "orb-0067",
+                "values": {
+                  "x": 540,
+                  "y": 287,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0064",
+            "timeMs": 173319,
+            "events": [
+              {
+                "id": "ev-0068",
+                "type": "orb.spawn",
+                "targetId": "orb-0068",
+                "values": {
+                  "x": 400,
+                  "y": 312,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0065",
+            "timeMs": 174016,
+            "events": [
+              {
+                "id": "ev-0069",
+                "type": "orb.spawn",
+                "targetId": "orb-0069",
+                "values": {
+                  "x": 220,
+                  "y": 249,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0066",
+            "timeMs": 175412,
+            "events": [
+              {
+                "id": "ev-0070",
+                "type": "orb.spawn",
+                "targetId": "orb-0070",
+                "values": {
+                  "x": 400,
+                  "y": 260,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0067",
+            "timeMs": 181691,
+            "events": [
+              {
+                "id": "ev-0071",
+                "type": "orb.spawn",
+                "targetId": "orb-0071",
+                "values": {
+                  "x": 580,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0068",
+            "timeMs": 187272,
+            "events": [
+              {
+                "id": "ev-0072",
+                "type": "orb.spawn",
+                "targetId": "orb-0072",
+                "values": {
+                  "x": 320,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0069",
+            "timeMs": 190063,
+            "events": [
+              {
+                "id": "ev-0073",
+                "type": "orb.spawn",
+                "targetId": "orb-0073",
+                "values": {
+                  "x": 480,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0070",
+            "timeMs": 191458,
+            "events": [
+              {
+                "id": "ev-0074",
+                "type": "orb.spawn",
+                "targetId": "orb-0074",
+                "values": {
+                  "x": 260,
+                  "y": 373,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0071",
+            "timeMs": 194249,
+            "events": [
+              {
+                "id": "ev-0075",
+                "type": "orb.spawn",
+                "targetId": "orb-0075",
+                "values": {
+                  "x": 540,
+                  "y": 369,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0072",
+            "timeMs": 197040,
+            "events": [
+              {
+                "id": "ev-0076",
+                "type": "orb.spawn",
+                "targetId": "orb-0076",
+                "values": {
+                  "x": 400,
+                  "y": 411,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0073",
+            "timeMs": 199830,
+            "events": [
+              {
+                "id": "ev-0077",
+                "type": "orb.spawn",
+                "targetId": "orb-0077",
+                "values": {
+                  "x": 220,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0074",
+            "timeMs": 201226,
+            "events": [
+              {
+                "id": "ev-0078",
+                "type": "orb.spawn",
+                "targetId": "orb-0078",
+                "values": {
+                  "x": 400,
+                  "y": 397,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0075",
+            "timeMs": 202621,
+            "events": [
+              {
+                "id": "ev-0079",
+                "type": "orb.spawn",
+                "targetId": "orb-0079",
+                "values": {
+                  "x": 580,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0076",
+            "timeMs": 205412,
+            "events": [
+              {
+                "id": "ev-0080",
+                "type": "orb.spawn",
+                "targetId": "orb-0080",
+                "values": {
+                  "x": 320,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0077",
+            "timeMs": 208202,
+            "events": [
+              {
+                "id": "ev-0081",
+                "type": "orb.spawn",
+                "targetId": "orb-0081",
+                "values": {
+                  "x": 480,
+                  "y": 395,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0078",
+            "timeMs": 210993,
+            "events": [
+              {
+                "id": "ev-0082",
+                "type": "orb.spawn",
+                "targetId": "orb-0082",
+                "values": {
+                  "x": 260,
+                  "y": 420,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0079",
+            "timeMs": 212388,
+            "events": [
+              {
+                "id": "ev-0083",
+                "type": "orb.spawn",
+                "targetId": "orb-0083",
+                "values": {
+                  "x": 540,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0080",
+            "timeMs": 213784,
+            "events": [
+              {
+                "id": "ev-0084",
+                "type": "orb.spawn",
+                "targetId": "orb-0084",
+                "values": {
+                  "x": 400,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0081",
+            "timeMs": 216574,
+            "events": [
+              {
+                "id": "ev-0085",
+                "type": "orb.spawn",
+                "targetId": "orb-0085",
+                "values": {
+                  "x": 220,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0082",
+            "timeMs": 219365,
+            "events": [
+              {
+                "id": "ev-0086",
+                "type": "orb.spawn",
+                "targetId": "orb-0086",
+                "values": {
+                  "x": 400,
+                  "y": 370,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0083",
+            "timeMs": 220760,
+            "events": [
+              {
+                "id": "ev-0087",
+                "type": "orb.spawn",
+                "targetId": "orb-0087",
+                "values": {
+                  "x": 580,
+                  "y": 403,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0084",
+            "timeMs": 223551,
+            "events": [
+              {
+                "id": "ev-0088",
+                "type": "orb.spawn",
+                "targetId": "orb-0088",
+                "values": {
+                  "x": 320,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0085",
+            "timeMs": 224946,
+            "events": [
+              {
+                "id": "ev-0089",
+                "type": "orb.spawn",
+                "targetId": "orb-0089",
+                "values": {
+                  "x": 480,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0086",
+            "timeMs": 228435,
+            "events": [
+              {
+                "id": "ev-0090",
+                "type": "orb.spawn",
+                "targetId": "orb-0090",
+                "values": {
+                  "x": 260,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0087",
+            "timeMs": 231226,
+            "events": [
+              {
+                "id": "ev-0091",
+                "type": "orb.spawn",
+                "targetId": "orb-0091",
+                "values": {
+                  "x": 540,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0088",
+            "timeMs": 233319,
+            "events": [
+              {
+                "id": "ev-0092",
+                "type": "orb.spawn",
+                "targetId": "orb-0092",
+                "values": {
+                  "x": 400,
+                  "y": 409,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0089",
+            "timeMs": 234714,
+            "events": [
+              {
+                "id": "ev-0093",
+                "type": "orb.spawn",
+                "targetId": "orb-0093",
+                "values": {
+                  "x": 220,
+                  "y": 428,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0090",
+            "timeMs": 236109,
+            "events": [
+              {
+                "id": "ev-0094",
+                "type": "orb.spawn",
+                "targetId": "orb-0094",
+                "values": {
+                  "x": 400,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0091",
+            "timeMs": 238900,
+            "events": [
+              {
+                "id": "ev-0095",
+                "type": "orb.spawn",
+                "targetId": "orb-0095",
+                "values": {
+                  "x": 580,
+                  "y": 370,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0092",
+            "timeMs": 245877,
+            "events": [
+              {
+                "id": "ev-0096",
+                "type": "orb.spawn",
+                "targetId": "orb-0096",
+                "values": {
+                  "x": 320,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0093",
+            "timeMs": 249365,
+            "events": [
+              {
+                "id": "ev-0097",
+                "type": "orb.spawn",
+                "targetId": "orb-0097",
+                "values": {
+                  "x": 480,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0094",
+            "timeMs": 251458,
+            "events": [
+              {
+                "id": "ev-0098",
+                "type": "orb.spawn",
+                "targetId": "orb-0098",
+                "values": {
+                  "x": 260,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0095",
+            "timeMs": 254249,
+            "events": [
+              {
+                "id": "ev-0099",
+                "type": "orb.spawn",
+                "targetId": "orb-0099",
+                "values": {
+                  "x": 540,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0096",
+            "timeMs": 255644,
+            "events": [
+              {
+                "id": "ev-0100",
+                "type": "orb.spawn",
+                "targetId": "orb-0100",
+                "values": {
+                  "x": 400,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0097",
+            "timeMs": 264016,
+            "events": [
+              {
+                "id": "ev-0101",
+                "type": "orb.spawn",
+                "targetId": "orb-0101",
+                "values": {
+                  "x": 220,
+                  "y": 330,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0098",
+            "timeMs": 268202,
+            "events": [
+              {
+                "id": "ev-0102",
+                "type": "orb.spawn",
+                "targetId": "orb-0102",
+                "values": {
+                  "x": 400,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0099",
+            "timeMs": 274481,
+            "events": [
+              {
+                "id": "ev-0103",
+                "type": "orb.spawn",
+                "targetId": "orb-0103",
+                "values": {
+                  "x": 580,
+                  "y": 428,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0100",
+            "timeMs": 277970,
+            "events": [
+              {
+                "id": "ev-0104",
+                "type": "orb.spawn",
+                "targetId": "orb-0104",
+                "values": {
+                  "x": 320,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0101",
+            "timeMs": 289830,
+            "events": [
+              {
+                "id": "ev-0105",
+                "type": "orb.spawn",
+                "targetId": "orb-0105",
+                "values": {
+                  "x": 480,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0102",
+            "timeMs": 291226,
+            "events": [
+              {
+                "id": "ev-0106",
+                "type": "orb.spawn",
+                "targetId": "orb-0106",
+                "values": {
+                  "x": 260,
+                  "y": 430,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0103",
+            "timeMs": 295412,
+            "events": [
+              {
+                "id": "ev-0107",
+                "type": "orb.spawn",
+                "targetId": "orb-0107",
+                "values": {
+                  "x": 540,
+                  "y": 298,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0104",
+            "timeMs": 297505,
+            "events": [
+              {
+                "id": "ev-0108",
+                "type": "orb.spawn",
+                "targetId": "orb-0108",
+                "values": {
+                  "x": 400,
+                  "y": 281,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0105",
+            "timeMs": 299598,
+            "events": [
+              {
+                "id": "ev-0109",
+                "type": "orb.spawn",
+                "targetId": "orb-0109",
+                "values": {
+                  "x": 220,
+                  "y": 293,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0106",
+            "timeMs": 300993,
+            "events": [
+              {
+                "id": "ev-0110",
+                "type": "orb.spawn",
+                "targetId": "orb-0110",
+                "values": {
+                  "x": 400,
+                  "y": 311,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0107",
+            "timeMs": 302388,
+            "events": [
+              {
+                "id": "ev-0111",
+                "type": "orb.spawn",
+                "targetId": "orb-0111",
+                "values": {
+                  "x": 580,
+                  "y": 371,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0108",
+            "timeMs": 303086,
+            "events": [
+              {
+                "id": "ev-0112",
+                "type": "orb.spawn",
+                "targetId": "orb-0112",
+                "values": {
+                  "x": 320,
+                  "y": 303,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0109",
+            "timeMs": 305877,
+            "events": [
+              {
+                "id": "ev-0113",
+                "type": "orb.spawn",
+                "targetId": "orb-0113",
+                "values": {
+                  "x": 480,
+                  "y": 293,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0110",
+            "timeMs": 306574,
+            "events": [
+              {
+                "id": "ev-0114",
+                "type": "orb.spawn",
+                "targetId": "orb-0114",
+                "values": {
+                  "x": 260,
+                  "y": 293,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0111",
+            "timeMs": 308667,
+            "events": [
+              {
+                "id": "ev-0115",
+                "type": "orb.spawn",
+                "targetId": "orb-0115",
+                "values": {
+                  "x": 540,
+                  "y": 245,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0112",
+            "timeMs": 309365,
+            "events": [
+              {
+                "id": "ev-0116",
+                "type": "orb.spawn",
+                "targetId": "orb-0116",
+                "values": {
+                  "x": 400,
+                  "y": 351,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0113",
+            "timeMs": 310760,
+            "events": [
+              {
+                "id": "ev-0117",
+                "type": "orb.spawn",
+                "targetId": "orb-0117",
+                "values": {
+                  "x": 220,
+                  "y": 290,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0114",
+            "timeMs": 312156,
+            "events": [
+              {
+                "id": "ev-0118",
+                "type": "orb.spawn",
+                "targetId": "orb-0118",
+                "values": {
+                  "x": 400,
+                  "y": 315,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0115",
+            "timeMs": 313551,
+            "events": [
+              {
+                "id": "ev-0119",
+                "type": "orb.spawn",
+                "targetId": "orb-0119",
+                "values": {
+                  "x": 580,
+                  "y": 355,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0116",
+            "timeMs": 314946,
+            "events": [
+              {
+                "id": "ev-0120",
+                "type": "orb.spawn",
+                "targetId": "orb-0120",
+                "values": {
+                  "x": 320,
+                  "y": 302,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0117",
+            "timeMs": 317040,
+            "events": [
+              {
+                "id": "ev-0121",
+                "type": "orb.spawn",
+                "targetId": "orb-0121",
+                "values": {
+                  "x": 480,
+                  "y": 293,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0118",
+            "timeMs": 317737,
+            "events": [
+              {
+                "id": "ev-0122",
+                "type": "orb.spawn",
+                "targetId": "orb-0122",
+                "values": {
+                  "x": 260,
+                  "y": 342,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0119",
+            "timeMs": 319830,
+            "events": [
+              {
+                "id": "ev-0123",
+                "type": "orb.spawn",
+                "targetId": "orb-0123",
+                "values": {
+                  "x": 540,
+                  "y": 251,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0120",
+            "timeMs": 320528,
+            "events": [
+              {
+                "id": "ev-0124",
+                "type": "orb.spawn",
+                "targetId": "orb-0124",
+                "values": {
+                  "x": 400,
+                  "y": 318,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0121",
+            "timeMs": 323319,
+            "events": [
+              {
+                "id": "ev-0125",
+                "type": "orb.spawn",
+                "targetId": "orb-0125",
+                "values": {
+                  "x": 220,
+                  "y": 322,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0122",
+            "timeMs": 324714,
+            "events": [
+              {
+                "id": "ev-0126",
+                "type": "orb.spawn",
+                "targetId": "orb-0126",
+                "values": {
+                  "x": 400,
+                  "y": 354,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0123",
+            "timeMs": 326109,
+            "events": [
+              {
+                "id": "ev-0127",
+                "type": "orb.spawn",
+                "targetId": "orb-0127",
+                "values": {
+                  "x": 580,
+                  "y": 329,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0124",
+            "timeMs": 328900,
+            "events": [
+              {
+                "id": "ev-0128",
+                "type": "orb.spawn",
+                "targetId": "orb-0128",
+                "values": {
+                  "x": 320,
+                  "y": 303,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0125",
+            "timeMs": 331691,
+            "events": [
+              {
+                "id": "ev-0129",
+                "type": "orb.spawn",
+                "targetId": "orb-0129",
+                "values": {
+                  "x": 480,
+                  "y": 329,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0126",
+            "timeMs": 334481,
+            "events": [
+              {
+                "id": "ev-0130",
+                "type": "orb.spawn",
+                "targetId": "orb-0130",
+                "values": {
+                  "x": 260,
+                  "y": 316,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0127",
+            "timeMs": 340760,
+            "events": [
+              {
+                "id": "ev-0131",
+                "type": "orb.spawn",
+                "targetId": "orb-0131",
+                "values": {
+                  "x": 540,
+                  "y": 386,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0128",
+            "timeMs": 341458,
+            "events": [
+              {
+                "id": "ev-0132",
+                "type": "orb.spawn",
+                "targetId": "orb-0132",
+                "values": {
+                  "x": 400,
+                  "y": 310,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0129",
+            "timeMs": 343551,
+            "events": [
+              {
+                "id": "ev-0133",
+                "type": "orb.spawn",
+                "targetId": "orb-0133",
+                "values": {
+                  "x": 220,
+                  "y": 365,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0130",
+            "timeMs": 348435,
+            "events": [
+              {
+                "id": "ev-0134",
+                "type": "orb.spawn",
+                "targetId": "orb-0134",
+                "values": {
+                  "x": 400,
+                  "y": 368,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0131",
+            "timeMs": 349133,
+            "events": [
+              {
+                "id": "ev-0135",
+                "type": "orb.spawn",
+                "targetId": "orb-0135",
+                "values": {
+                  "x": 580,
+                  "y": 339,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0132",
+            "timeMs": 349830,
+            "events": [
+              {
+                "id": "ev-0136",
+                "type": "orb.spawn",
+                "targetId": "orb-0136",
+                "values": {
+                  "x": 320,
+                  "y": 291,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0133",
+            "timeMs": 354016,
+            "events": [
+              {
+                "id": "ev-0137",
+                "type": "orb.spawn",
+                "targetId": "orb-0137",
+                "values": {
+                  "x": 480,
+                  "y": 309,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0134",
+            "timeMs": 360295,
+            "events": [
+              {
+                "id": "ev-0138",
+                "type": "orb.spawn",
+                "targetId": "orb-0138",
+                "values": {
+                  "x": 260,
+                  "y": 319,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0135",
+            "timeMs": 360993,
+            "events": [
+              {
+                "id": "ev-0139",
+                "type": "orb.spawn",
+                "targetId": "orb-0139",
+                "values": {
+                  "x": 540,
+                  "y": 297,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0136",
+            "timeMs": 362388,
+            "events": [
+              {
+                "id": "ev-0140",
+                "type": "orb.spawn",
+                "targetId": "orb-0140",
+                "values": {
+                  "x": 400,
+                  "y": 279,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0137",
+            "timeMs": 363784,
+            "events": [
+              {
+                "id": "ev-0141",
+                "type": "orb.spawn",
+                "targetId": "orb-0141",
+                "values": {
+                  "x": 220,
+                  "y": 290,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0138",
+            "timeMs": 365877,
+            "events": [
+              {
+                "id": "ev-0142",
+                "type": "orb.spawn",
+                "targetId": "orb-0142",
+                "values": {
+                  "x": 250,
+                  "y": 380,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              },
+              {
+                "id": "ev-0143",
+                "type": "orb.spawn",
+                "targetId": "orb-0143",
+                "values": {
+                  "x": 550,
+                  "y": 380,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0139",
+            "timeMs": 366574,
+            "events": [
+              {
+                "id": "ev-0144",
+                "type": "orb.spawn",
+                "targetId": "orb-0144",
+                "values": {
+                  "x": 580,
+                  "y": 305,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0140",
+            "timeMs": 367272,
+            "events": [
+              {
+                "id": "ev-0145",
+                "type": "orb.spawn",
+                "targetId": "orb-0145",
+                "values": {
+                  "x": 250,
+                  "y": 220,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              },
+              {
+                "id": "ev-0146",
+                "type": "orb.spawn",
+                "targetId": "orb-0146",
+                "values": {
+                  "x": 550,
+                  "y": 220,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0141",
+            "timeMs": 374249,
+            "events": [
+              {
+                "id": "ev-0147",
+                "type": "orb.spawn",
+                "targetId": "orb-0147",
+                "values": {
+                  "x": 250,
+                  "y": 220,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              },
+              {
+                "id": "ev-0148",
+                "type": "orb.spawn",
+                "targetId": "orb-0148",
+                "values": {
+                  "x": 550,
+                  "y": 220,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0142",
+            "timeMs": 374946,
+            "events": [
+              {
+                "id": "ev-0149",
+                "type": "orb.spawn",
+                "targetId": "orb-0149",
+                "values": {
+                  "x": 260,
+                  "y": 304,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0143",
+            "timeMs": 376342,
+            "events": [
+              {
+                "id": "ev-0150",
+                "type": "orb.spawn",
+                "targetId": "orb-0150",
+                "values": {
+                  "x": 540,
+                  "y": 314,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0144",
+            "timeMs": 377737,
+            "events": [
+              {
+                "id": "ev-0151",
+                "type": "orb.spawn",
+                "targetId": "orb-0151",
+                "values": {
+                  "x": 400,
+                  "y": 295,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0145",
+            "timeMs": 381226,
+            "events": [
+              {
+                "id": "ev-0152",
+                "type": "orb.spawn",
+                "targetId": "orb-0152",
+                "values": {
+                  "x": 250,
+                  "y": 380,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              },
+              {
+                "id": "ev-0153",
+                "type": "orb.spawn",
+                "targetId": "orb-0153",
+                "values": {
+                  "x": 550,
+                  "y": 380,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0146",
+            "timeMs": 382621,
+            "events": [
+              {
+                "id": "ev-0154",
+                "type": "orb.spawn",
+                "targetId": "orb-0154",
+                "values": {
+                  "x": 400,
+                  "y": 278,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0147",
+            "timeMs": 383319,
+            "events": [
+              {
+                "id": "ev-0155",
+                "type": "orb.spawn",
+                "targetId": "orb-0155",
+                "values": {
+                  "x": 580,
+                  "y": 293,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "kf-0148",
+            "timeMs": 384714,
+            "events": [
+              {
+                "id": "ev-0156",
+                "type": "orb.spawn",
+                "targetId": "orb-0156",
+                "values": {
+                  "x": 320,
+                  "y": 278,
+                  "orbType": "static",
+                  "interactionType": "click",
+                  "radius": 20,
+                  "durationMs": 1450,
+                  "fadeInMs": 150,
+                  "fadeOutMs": 180,
+                  "warningFlashMs": 90,
+                  "pulseScale": 1.08,
+                  "pulseDurationMs": 320,
+                  "fragmentCount": 10
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "audio": {
+        "src": "./clockwork-hearts.mp3",
+        "offsetMs": 0
+      }
+    }
+  ]
+}
